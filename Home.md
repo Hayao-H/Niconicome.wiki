@@ -1,1 +1,2 @@
-Welcome to the Niconicome wiki!
+# Niconicome wiki
+現在作成中です… 🚧 
