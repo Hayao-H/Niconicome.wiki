@@ -64,7 +64,7 @@ Niconicome.exeファイルをダブルクリックして実行します。初回
 [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/delete-video.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/delete-video.JPG)
 
 ## チャンネル動画やマイリストなどを追加する
-1. 準備
+1. 準備  
 適当なプレイリストを追加します。  
 **注意:プレイリストは動画を登録していないプレイリストの子またはルートプレイリストの子としてしか追加出来ません。**  
 今回はルート>>アニメ>>ご注文はうさぎですか？としました。
