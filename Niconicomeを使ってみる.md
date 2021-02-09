@@ -1,0 +1,87 @@
+# 概要
+このページでは、本ソフトの使い方を簡単に紹介します。  
+**現在、ドキュメントが充実していませんのでこちらのページだけではカバーできていない仕様があります。ご了承ください。**
+## 目次
+- [ダウンロードしてファイルを配置する](#ダウンロードしてファイルを配置する)
+- [はじめてのプレイリスト](#はじめてのプレイリスト)
+- [動画を追加してみる](#動画を追加してみる)
+- [動画を削除する](#動画を削除する)
+- [チャンネル動画やマイリストなどを追加する](#チャンネル動画やマイリストなどを追加する)
+- [動画をダウンロードする](#動画をダウンロードする)
+
+## ダウンロードしてファイルを配置する
+1. [リリースページ](https://github.com/Hayao-H/Niconicome/releases)で最新のファイルをダウンロードする  
+x64・x86の2通りのビルドがあります。お使いのマシンに合わせてDLしてください。([確認法方はこちら](https://support.microsoft.com/ja-jp/windows/32-%E3%83%93%E3%83%83%E3%83%88%E3%81%A8-64-%E3%83%93%E3%83%83%E3%83%88%E3%81%AE-windows-%E3%82%88%E3%81%8F%E5%AF%84%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%E8%B3%AA%E5%95%8F-c6ca9541-8dce-4d48-0415-94a3faa2e13d))
+
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/download.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/download.png)
+
+2. zipファイルを展開する  
+[7zip](https://sevenzip.osdn.jp/)がおすすめですが、展開できれば何でも良いです。  
+Powershellの```Expand-Archive```コマンドは追加のインストールが要らないのでそちらも良いかもしれません。
+## 起動してログインする
+1. 起動する  
+Niconicome.exeファイルをダブルクリックして実行します。初回実行時は起動に時間が掛かる可能性があります(20秒程度？)。  
+このようなウィンドウが開きます。  
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/mainwindow.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/mainwindow.JPG)
+2. ログインする  
+右上の「ログイン」ボタンを押して下さい。下のような画面が開きます。  
+ユーザー名とパスワードを入力して、「ログイン」ボタンを押しましょう。  
+[<img width="400" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/login.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/login.JPG)
+
+おめでとうございます。ログインに成功しました。:tada:
+## はじめてのプレイリスト
+1. プレイリストを作成する　　
+左側にある「プレイリスト一覧」は「ルートプレイリスト」です。  
+このプレイリストには動画を追加することが出来ません。代わりに、**子プレリストを追加することが出来ます。**
+では、「ルートプレイリスト」を右クリックして、表示されるメニューの「プレイリストを追加する」を押して下さい。  
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/add-playlist.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/add-playlist.JPG)
+
+「プレイリスト一覧」の左側に「>」が表示されています。「プレイリスト一覧」をダブルクリックするか、この「>」をクリックするとツリーが展開します。　　
+ここで、「新しいプレイリスト」をクリックして下さい。  
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/playlist-selected.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/playlist-selected.JPG)
+
+プレイリストが選択されて、各種のボタンが有効になりました。  
+3. プレイリスト名を変更する  
+このままでは見栄えが悪いので、プレイリスト名を変更しましょう。上部の鉛筆アイコンをクリックします。  
+[<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/edit-playlist.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/edit-playlist.JPG)
+
+「プレイリスト名」のフォームを適当な名前に書き換えます。その後「適用」して下さい。(今回は「お気に入り」としました。)
+## 動画を追加してみる
+画面上部の「ID・検索キーワード入力窓」にニコニコ動画の動画IDを入力して下さい。入力し終わったら、「登録」を押します。
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/sm9.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/sm9.JPG)
+
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/sm9-added.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/sm9-added.JPG)
+
+陰陽師が追加されました。
+## 動画を削除する
+せっかく追加しましたが、動画を削除します。  
+動画の上で右クリック⇒「動画を削除」でも大丈夫ですが、削除したい動画が複数ある場合はサムネイルの左のチェックボックスにチェックを入れてから右クリック⇒「動画を削除」でまとめて削除できます。  
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/delete-video.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/delete-video.JPG)
+## チャンネル動画やマイリストなどを追加する
+1. 準備
+適当なプレイリストを追加します。  
+**注意:プレイリストは動画を登録していないプレイリストの子またはルートプレイリストの子としてしか追加出来ません。**  
+今回はルート>>アニメ>>ご注文はうさぎですか？としました。
+
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/gochiusa.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/gochiusa.JPG)  
+2. チャンネル動画を追加する  
+上部のクリップアイコン(右から4番目)をクリックします。
+
+[<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/remote-settings.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/remote-settings.JPG) 
+
+開いた画面のドロップダウンメニューで「チャンネル」を選択し、チャンネルID(gochiusa)を入力します。その後「登録」を押してください。
+
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/gochiusa-added.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/gochiusa-added.JPG) 
+
+「ご注文はうさぎですか？」が追加されました。サーバーから再取得するには、上部一番右の「同期」ボタンを押して下さい。
+## 動画をダウンロードする
+1. 準備
+ダウンロード先を指定することが出来ます。プレイリスト名を変更するときにクリックした鉛筆ボタンを押すと表示される画面で、「参照」ボタンをクリックして設定して下さい。
+2. ダウンロード
+ダウンロードしたい動画のチェックボックスにチェックを入れたら、画面下部でダウンロードオプションを設定して下さい。  
+今回は東方project系の動画をDLするのでかんたんコメントはDLしません。　　
+設定したら、「ダウンロード」ボタンを押して下さい。  
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/bad-apple.JPG"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/bad-apple.JPG) 
+
+3. 確認する
+動画一覧で右クリックすると表示されるメニューの「保存フォルダーを開く」をクリックして確認してみましょう。
