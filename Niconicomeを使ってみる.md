@@ -11,11 +11,11 @@
 - [動画をダウンロードする](#動画をダウンロードする)
 
 ## はじめに
-- 32bit版Windowsをお使いの方へ【重要】  
+- **32bit版Windowsをお使いの方へ【重要】**  
 同梱のffmpegは64bit版となっております。32bit版は公式が紹介しているリンク先のサイトではビルドされておらず海外のサイトでしか新しいバージョンを発見できないためリリース時に同梱しておりません。  
 32bit版OSをご利用の方はご自分の責任の下で32bit版のffmpegのバイナリに差し替えてください。  
 その際ファイル名はffmpeg.exeから変更しないでください。  
-https://www.google.com/search?q=ffmpeg+windows+32bit
+[Google検索](https://www.google.com/search?q=ffmpeg+windows+32bit)
 
 ## ダウンロードしてファイルを配置する
 1. [リリースページ](https://github.com/Hayao-H/Niconicome/releases)で最新のファイルをダウンロードする  
