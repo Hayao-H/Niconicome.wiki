@@ -20,6 +20,8 @@
 
 ## サポート
 - [Twitter](https://twitter.com/NiconicomeD)
+- [匿名でバグ報告する-マシュマロ](https://marshmallow-qa.com/niconicomed)  
+    ※TLへの投稿を防ぐため、回答はいたしません。回答が必要な場合はメールアドレスをお伝えいただくか、[Twitter](https://twitter.com/NiconicomeD)または[Discussions](../discussions)からお願いします。
 - 5chのスレッド
 
 ## バグを発見したときは...
