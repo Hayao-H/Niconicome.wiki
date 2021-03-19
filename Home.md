@@ -25,7 +25,7 @@
 ## 開発に参加する
 
 - [Issue](https://github.com/Hayao-H/Niconicome/issues)
-- [Slack](https://niconicome.slack.com/join/shared_invite/zt-m6lkfs8x-FOFfXexhB0JlhnUVps0qEA#/)
+- [Slack](https://join.slack.com/t/niconicome/shared_invite/zt-ob8ff84w-ffXrVh1TDEokbsgahkVAIw)
 
 ## サポート
 
