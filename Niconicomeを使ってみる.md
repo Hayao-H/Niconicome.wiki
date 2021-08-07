@@ -9,8 +9,10 @@
 
   - [目次](#目次)
   - [はじめに](#はじめに)
+  - [アドオンをダウンロードする](#ダウンロードしてファイルを配置する)
   - [ダウンロードしてファイルを配置する](#ダウンロードしてファイルを配置する)
   - [起動してログインする](#起動してログインする)
+  - [アドオンをインストールする](#アドオンをインストールする)
   - [はじめてのプレイリスト](#はじめてのプレイリスト)
   - [動画を追加してみる](#動画を追加してみる)
   - [動画を削除する](#動画を削除する)
@@ -24,6 +26,15 @@
 32bit版OSをご利用の方はご自分の責任の下で32bit版のffmpegのバイナリに差し替えてください。  
 その際ファイル名はffmpeg.exeから変更しないでください。  
 [Google検索](https://www.google.com/search?q=ffmpeg+windows+32bit)
+
+
+## アドオンをダウンロードする
+
+**:warning:v0.8.0から、別途[PageAnalyzePlugin](https://github.com/Hayao-H/PageAnalyzePlugin)のインストールが必要になりました。ページの解析に必要ですので、必ずインストールしてください。**
+1. *PageAnalyzePlugin*の[リリースページ](https://github.com/Hayao-H/PageAnalyzePlugin/releases)から書庫ファイルをDLします。（**必ず最新版をDLしてください。**）
+
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/014.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/014.jpg)
+2. DLしたファイルは**解凍しないでください。**
 
 ## ダウンロードしてファイルを配置する
 
@@ -50,6 +61,18 @@
 
     おめでとうございます。ログインに成功しました。:tada:
 
+## アドオンをインストールする
+
+1. アドオンマネージャーを開く
+    左上の[ハンバーガーメニュー](https://www.google.co.jp/search?q=%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC&tbm=isch)を押すと表示されるの「ログイン」ボタンを押して下さい。下のような画面 が開きます。 
+        [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg)
+2. 「追加」ボタンを押して表示されたウィンドウで先程DLしたアドオンを選択してください。
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/016.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/016.jpg)
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/017.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/017.jpg)
+3. 右下の矢印を押しながら、権限等の詳細をお読みください。
+4. 「インストール」ボタンを押してください。
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/018.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/018.jpg)
+5. 表示された支持に従って再起動してください。再起動後、「出力」に初期化完了のメッセージが出ていればインストール成功です。
 ## はじめてのプレイリスト
 
 1. プレイリストを作成する  
