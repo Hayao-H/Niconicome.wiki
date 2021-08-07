@@ -65,7 +65,9 @@
 
 1. アドオンマネージャーを開く
     左上の[ハンバーガーメニュー](https://www.google.co.jp/search?q=%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC&tbm=isch)を押すと表示されるの「ログイン」ボタンを押して下さい。下のような画面 が開きます。 
-        [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg)
+
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/015.jpg)
+
 2. 「追加」ボタンを押して表示されたウィンドウで先程DLしたアドオンを選択してください。
     [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/016.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/016.jpg)
     [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/017.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/017.jpg)
