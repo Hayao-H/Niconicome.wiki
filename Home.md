@@ -4,12 +4,7 @@
 
 ## チュートリアル
 
-#### v0.12.0以降
-[[Niconicomeを使ってみる|Niconicomeを使ってみる_v2]]
-
-### v0.11.2以前
 [[Niconicomeを使ってみる|Niconicomeを使ってみる]]
-
 
 ## NicomentXenoglossiaからの移行
 
