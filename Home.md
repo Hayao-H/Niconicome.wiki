@@ -34,12 +34,12 @@
 - [Twitter](https://twitter.com/NiconicomeD)のDM・・・たぶんこれが一番反応が早いです。
 - [匿名でバグ報告する-マシュマロ](https://marshmallow-qa.com/niconicomed)  
     ※TLへの投稿を防ぐため、回答はいたしません。回答が必要な場合はメールアドレスをお伝えいただくか、[Twitter](https://twitter.com/NiconicomeD)または[Discussions](../discussions)からお願いします。
-- [5chの現行スレッド](https://egg.5ch.net/test/read.cgi/software/1616992508/l50)（作者の5chでのトッリップ：◆lIT2YaTbZI ）
+- [5chの現行スレッド](https://egg.5ch.net/test/read.cgi/software/1659703112/)（作者の5chでのトッリップ：◆lIT2YaTbZI ）
 
 ## 今後の予定
 
 - [ロードマップ](./ロードマップ)
-- [現在対応中の事項](https://github.com/Hayao-H/Niconicome/projects/1)
+- [現在対応中の事項](https://github.com/users/Hayao-H/projects/3)
 
 ## バグを発見したときは
 
