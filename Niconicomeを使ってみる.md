@@ -6,7 +6,6 @@
 ## 目次
 
 - [概要](#概要)
-
   - [目次](#目次)
   - [はじめに](#はじめに)
   - [ダウンロードしてファイルを配置する](#ダウンロードしてファイルを配置する)
@@ -50,11 +49,10 @@
 1. 起動する  
     Niconicome.exeファイルをダブルクリックして実行します。初回実行時は起動に時間が掛かる可能性があります(10秒程度？)。 :stopwatch: 
     このようなウィンドウが開きます。  
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/002.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/002.jpg)
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/002.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/002.png)
 2. ログインする  
-    左上のログインボタンを押して下さい。下のような画面 が開きます。  
-    ユーザー名とパスワードを入力して、「ログイン」ボタンを押しましょう。  
-    [<img width="400" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/003.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/003.jpg)
+    左上のログインボタンを押して下さい。ニコニコのログイン画面が表示されるので、そのままログインしましょう。
+    [<img width="400" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/003.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/003.png)
 
     おめでとうございます。ログインに成功しました。:tada:
 
@@ -65,19 +63,19 @@
     このプレイリストには動画を追加することが出来ません。代わりに、**子プレリストを追加することが出来ます。**
     では、「ルートプレイリスト」を右クリックして、表示されるメニューの「プレイリストを追加する」をクリックしてみましょう。
 
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/004.jpg" />](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/004.jpg)
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/004.png" />](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/004.png)
 
     「プレイリスト一覧」の左側に「>」が表示されています。「プレイリスト一覧」をダブルクリックするか、この「>」をクリックするとツリーが展開します。　　
     ここで、「新しいプレイリスト」をクリックして下さい。
 
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/005.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/005.jpg)
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/005.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/005.png)
 
     プレイリストが選択されて、各種のボタンが有効になりました。  
 
 3. プレイリスト名を変更する  
     このままでは見栄えが悪いので、プレイリスト名を変更しましょう。上部の[鉛筆アイコン](./画面の解説#8-プレイリスト情報編集)をクリックします。
 
-    [<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/006.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/006.jpg)
+    [<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/006.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/006.png)
 
 「プレイリスト名」のフォームを適当な名前に書き換えます。その後「適用」して下さい。(今回は「お気に入り」としました。)
 
@@ -85,9 +83,9 @@
 
 画面上部の「[ID・検索キーワード入力窓](./画面の解説#2-IDURL検索ワード入力欄)」にニコニコ動画の動画IDを入力して下さい。(今回はsm9)入力し終わったら、「登録」を押します。（エンターキーを押しても大丈夫です:ok:）
 
-[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/007.jpg" />](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/007.jpg)
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/007.png" />](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/007.png)
 
-[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/008.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/008.jpg)
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/008.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/008.png)
 
 陰陽師が[登録](./用語解説#登録)されました。
 
@@ -96,27 +94,27 @@
 せっかく追加しましたが、動画を削除します。:x:
 動画の上で右クリック⇒「動画を削除する」でも大丈夫ですが、削除したい動画が複数ある場合はサムネイルの左のチェックボックスにチェックを入れてから右クリック⇒「動画を削除うる」でまとめて削除できます。
 
-[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/009.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/009.jpg)
+[<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/009.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/009.png)
 
 ## チャンネル動画やマイリストなどを追加する
 
 1. 準備  
     適当なプレイリストを追加します。  
     **注意:プレイリストは動画を登録していないプレイリストの子またはルートプレイリ   ストの子とし   てしか追加出来ません。**  
-        今回は「ルート>>アニメ>>ぼっち・ざ・ろっく！」としました。
+        今回は「ルート>>アニメ>>ゆるキャン△ SEASON３」としました。
 
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/010.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/010.jpg)
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/010.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/010.png)
 
 2. チャンネル動画を追加する  
 
     上部の[鉛筆アイコン](./画面の解説#1-9-プレイリスト情報編集)をクリックします。
 
-    [<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/011.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/011.jpg)
+    [<img width="300" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/011.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/011.png)
 
     開いた画面のドロップダウンメニューで「チャンネル」を選択し、チャンネルID(bocchi_rocks)を「リモートプレイリストのID」に入力します。その後「保存」を押してから「戻る」を押してください。  
     さらに、戻った先の画面で上部の[クラウドアイコン]()をクリックしてください。
 
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/012.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/012.jpg) 
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/012.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/012.png) 
 
     ぼざろ各話が追加されました。サーバーから再取得するには、もう一度上部の[クラウドアイコン]()を押して下さい。
 
@@ -126,10 +124,9 @@
     ダウンロード先を指定することが出来ます。プレイリスト名を変更するときにクリックした[鉛筆ボタン](./画面の解説#1-9プレイリスト情報編集)を押すと表示される[画面](./画面の解説#プレイリスト情報編集ウィンドウ)で、「保存先パス」に入力して**保存して下さい**:warning:。
 2. ダウンロード
     ダウンロードしたい動画のチェックボックスにチェックを入れたら、[画面下部](./画面の解説#4-ダウンロード設定)でダウンロードオプションを設定して下さい。  
-    今回は東方project系の動画をDLするのでかんたんコメントはDLしません。  
     設定したら、「[ダウンロード](./画面の解説#4-6-ダウンロード)」ボタンを押して下さい。
 
-    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/013.jpg"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/013.jpg) 
+    [<img width="500" src="https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/013.png"/>](https://raw.githubusercontent.com/Hayao-H/Niconicome/img/src/wiki/getting-started/013.png) 
 
 3. 確認する  
     [動画リスト](./画面の解説#3-動画リスト)で右クリックすると表示されるメニューの「[保存フォルダーを開く](./動画のコンテクストメニュー#保存フォルダーを開く)」をクリックして確認してみましょう。  
