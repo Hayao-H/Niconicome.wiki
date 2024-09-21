@@ -3,7 +3,7 @@
 ## 更新情報
 最終更新日 | 対応バージョン | 現在の最新バージョン(自動更新)
 :---: | :---: | :---:
-2024/09/16 | [0.14.1](https://github.com/Hayao-H/Niconicome/releases/tag/v0.14.1) | [![GitHub Release](https://img.shields.io/github/v/release/Hayao-H/Niconicome?include_prereleases)](https://github.com/Hayao-H/Niconicome/releases/latest)
+2024/09/21 | [0.14.2](https://github.com/Hayao-H/Niconicome/releases/tag/v0.14.2) | [![GitHub Release](https://img.shields.io/github/v/release/Hayao-H/Niconicome?include_prereleases)](https://github.com/Hayao-H/Niconicome/releases/latest)
 
 
 ## チュートリアル
